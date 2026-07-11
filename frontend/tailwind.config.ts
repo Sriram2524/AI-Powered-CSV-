@@ -30,6 +30,10 @@ const config: Config = {
         mono: ["var(--font-mono)", "monospace"],
       },
       keyframes: {
+        "bar-glint": {
+  "0%": { transform: "translateX(-100%)" },
+  "100%": { transform: "translateX(600%)" },
+},
         "fade-up": {
           "0%": { opacity: "0", transform: "translateY(12px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
@@ -52,6 +56,7 @@ const config: Config = {
         },
       },
       animation: {
+        "bar-glint": "bar-glint 1.6s ease-out",
         "fade-up": "fade-up 0.5s ease-out both",
         "pulse-border": "pulse-border 2s ease-in-out infinite",
         "dash-flow": "dash-flow 1s linear infinite",
