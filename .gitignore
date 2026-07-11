@@ -1,6 +1,24 @@
+# Dependencies
 node_modules/
+
+# Build outputs
 dist/
+.next/
+out/
+
+# Environment files
 .env
+.env.local
+.env.*.local
+
+# Logs
 *.log
+
+# Testing
 coverage/
+
+# OS
 .DS_Store
+
+# Next.js
+next-env.d.ts
