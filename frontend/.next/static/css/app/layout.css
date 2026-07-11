@@ -1,0 +1,105 @@
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Space_Grotesk","arguments":[{"subsets":["latin"],"weight":["500","600","700"],"variable":"--font-display"}],"variableName":"displayFont"} ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@font-face {
+  font-family: '__Space_Grotesk_Fallback_39084e';
+  src: local("Arial");
+  ascent-override:89.71%;
+  descent-override:26.62%;
+  line-gap-override:0.00%;
+  size-adjust:109.69%;
+}@font-face {font-family: '__Space_Grotesk_Fallback_Fallback_39084e';src: local("Arial");ascent-override: 89.71%;descent-override: 26.62%;line-gap-override: 0.00%;size-adjust: 109.69%
+}.__className_39084e {font-family: '__Space_Grotesk_Fallback_39084e', '__Space_Grotesk_Fallback_Fallback_39084e';font-style: normal
+}.__variable_39084e {--font-display: '__Space_Grotesk_Fallback_39084e', '__Space_Grotesk_Fallback_Fallback_39084e'
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Plus_Jakarta_Sans","arguments":[{"subsets":["latin"],"weight":["400","500","600"],"variable":"--font-body"}],"variableName":"bodyFont"} ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@font-face {
+  font-family: '__Plus_Jakarta_Sans_Fallback_074c63';
+  src: local("Arial");
+  ascent-override:98.88%;
+  descent-override:21.15%;
+  line-gap-override:0.00%;
+  size-adjust:104.98%;
+}@font-face {font-family: '__Plus_Jakarta_Sans_Fallback_Fallback_074c63';src: local("Arial");ascent-override: 98.88%;descent-override: 21.15%;line-gap-override: 0.00%;size-adjust: 104.98%
+}.__className_074c63 {font-family: '__Plus_Jakarta_Sans_Fallback_074c63', '__Plus_Jakarta_Sans_Fallback_Fallback_074c63';font-style: normal
+}.__variable_074c63 {--font-body: '__Plus_Jakarta_Sans_Fallback_074c63', '__Plus_Jakarta_Sans_Fallback_Fallback_074c63'
+}
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"JetBrains_Mono","arguments":[{"subsets":["latin"],"weight":["400","500"],"variable":"--font-mono"}],"variableName":"monoFont"} ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+@font-face {
+  font-family: '__JetBrains_Mono_Fallback_81aec9';
+  src: local("Arial");
+  ascent-override:75.79%;
+  descent-override:22.29%;
+  line-gap-override:0.00%;
+  size-adjust:134.59%;
+}@font-face {font-family: '__JetBrains_Mono_Fallback_Fallback_81aec9';src: local("Arial");ascent-override: 75.79%;descent-override: 22.29%;line-gap-override: 0.00%;size-adjust: 134.59%
+}.__className_81aec9 {font-family: '__JetBrains_Mono_Fallback_81aec9', '__JetBrains_Mono_Fallback_Fallback_81aec9';font-style: normal
+}.__variable_81aec9 {--font-mono: '__JetBrains_Mono_Fallback_81aec9', '__JetBrains_Mono_Fallback_Fallback_81aec9'
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0b0f1e;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(79, 227, 193, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(255, 139, 94, 0.05), transparent);
+  color: #edeff8;
+  min-height: 100vh;
+}
+
+/* Slim, quiet scrollbars for data tables */
+.scroll-thin::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background-color: #262e4a;
+  border-radius: 999px;
+}
+.scroll-thin::-webkit-scrollbar-thumb:hover {
+  background-color: #4fe3c1;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid #4fe3c1;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Tabular numerals for anything counting */
+.tabular-nums {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
